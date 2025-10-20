@@ -1,3 +1,7 @@
+:root {
+  --color-scheme-1-border: rgba(3, 10, 6, 0.15);
+}
+
 .contact-section {
   font-family: var(--second-family);
   display: flex;
